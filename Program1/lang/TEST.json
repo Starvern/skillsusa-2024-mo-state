@@ -1,0 +1,14 @@
+{
+  "name_input": "what is your name huh",
+  "ssn": "give me your ssn",
+  "pay_code": "whats the pay number 1 through 5",
+  "employee_name": "pay code of {code} and name is {last_name}, {first_name} paid at ${rate}/hr (the ssn: {ssn})",
+  "hours_worked": "what hours did you put in",
+  "employee_greeting": "hi! {employee}",
+  "gross_pay": "${amt} of gross pay",
+  "insurance": "-${amt} gone to insurance",
+  "taxes": "-${amt} gone to taxes",
+  "net_pay": "${amt} is what your left with",
+  "regular_hours": "worked {hours} regular hours",
+  "overtime_hours": "worked {hours} extra overtime hours!"
+}

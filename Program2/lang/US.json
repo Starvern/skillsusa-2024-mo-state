@@ -1,0 +1,10 @@
+{
+  "name_input": "What is your team name?",
+  "fish": "Enter a fish. (format: name, weight) (ex: blue, 20)",
+  "team_name": "Team {name}",
+  "actual_weight": "Total Actual Weight: {weight}",
+  "adjusted_weight": "Total Adjusted Weight: {weight}",
+  "fish_header": "Fish Caught:",
+  "fish_body": " - {fish}",
+  "fish_format": "{name}, {weight} lbs (adj: {adjusted} lbs)"
+}

@@ -1,0 +1,14 @@
+{
+  "name_input": "What is your first name and last name? (ex: John Smith)",
+  "ssn": "What is your social security number? (9 digits)",
+  "pay_code": "What is your pay code? (1-5)",
+  "employee_name": "{first_name} {last_name}, pay code {code} at ${rate}/hr ({ssn})",
+  "hours_worked": "How many hours did you work?",
+  "employee_greeting": "Hello, {employee}",
+  "gross_pay": "Gross Pay: ${amt}",
+  "insurance": "Insurance: -${amt}",
+  "taxes": "Taxes: -${amt}",
+  "net_pay": "Net Pay: ${amt}",
+  "regular_hours": "Regular: {hours} hours",
+  "overtime_hours": "Overtime: {hours} hours"
+}
